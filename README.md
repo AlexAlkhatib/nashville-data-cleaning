@@ -1,4 +1,4 @@
-# 🏠 Nashville Housing Data Cleaning (SQL)
+# 🏠 Nashville Housing Data Cleaning
 
 Ce projet consiste à **nettoyer et préparer un dataset immobilier (Nashville Housing Data)** en utilisant **SQL** afin de le rendre exploitable pour l’analyse de données.
 
