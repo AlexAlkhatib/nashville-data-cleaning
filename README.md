@@ -154,4 +154,4 @@ Ingénieur en Intelligence Artificielle — Passionné par la data, le backend e
 
 ## 📄 Licence
 
-MIT License
+MIT License — Copyright (c) 2026 Alex Alkhatib
