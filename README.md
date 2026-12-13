@@ -123,12 +123,22 @@ DROP COLUMN SaleDate;
 ## 📁 Structure du Projet
 
 ```
-nashville-housing-data-cleaning
-│
+nashville-data-cleaning/
+├── .gitattributes
+├── LICENSE
 ├── Nashville Housing Data Cleaning.ipynb
-├── SQL_Data_Cleaning.sql
+├── Nashville Housing Data Cleaning.pdf
 ├── README.md
-└── dataset/
+├── data/
+│   ├── Nashville_Housing_Cleaned.csv
+│   └── Nashville_Housing_Data_for_Data_Cleaning.csv
+├── sql/
+│   ├── housing_data_cleaning_queries.sql
+│   └── load_housing_data.sql
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
